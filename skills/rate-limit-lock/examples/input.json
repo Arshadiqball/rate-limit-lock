@@ -1,0 +1,5 @@
+{
+  "spec": "gateway rate limit 60",
+  "anchor": "rate limit",
+  "draft": "The rate limit is 60 requests each minute."
+}
